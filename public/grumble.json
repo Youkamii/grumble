@@ -1,5 +1,5 @@
 {
-  "renderedAt": "2027-01-01T21:05:13.656Z",
+  "renderedAt": "2027-01-02T03:03:04.600Z",
   "items": [
     {
       "source": "claude",
@@ -24,17 +24,17 @@
     },
     {
       "source": "codex",
-      "ts": "2026-12-21T15:48:41.689Z",
-      "text": "처음부터 도감 그림이랑 나란히 놓고 봤어야지.",
-      "target": "misc",
-      "kind": "mutter"
-    },
-    {
-      "source": "codex",
       "ts": "2026-11-01T04:42:13.630Z",
       "text": "꿍시렁: 마지막 측정 필드를 잘못 짚었네. 촬영 다 해 놓고 아쉽다.",
       "target": "self",
       "kind": "confession"
+    },
+    {
+      "source": "codex",
+      "ts": "2026-12-21T15:48:41.689Z",
+      "text": "처음부터 도감 그림이랑 나란히 놓고 봤어야지.",
+      "target": "misc",
+      "kind": "mutter"
     },
     {
       "source": "codex",
